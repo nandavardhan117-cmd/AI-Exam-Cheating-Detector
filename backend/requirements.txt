@@ -1,0 +1,53 @@
+# ══════════════════════════════════════════════════════
+# ProctorAI Backend — Requirements (Python 3.11+ / 3.14)
+# Install: pip install -r requirements.txt
+# ══════════════════════════════════════════════════════
+
+# ── Web Framework ──────────────────────────────────────
+fastapi
+uvicorn[standard]
+websockets
+python-multipart
+aiofiles
+
+# ── Authentication ─────────────────────────────────────
+python-jose[cryptography]
+passlib[bcrypt]
+
+# ── Database ───────────────────────────────────────────
+motor
+pymongo
+
+# ── Validation / Config ────────────────────────────────
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv
+
+# ── HTTP Client ────────────────────────────────────────
+httpx
+
+# ── Computer Vision & AI ───────────────────────────────
+opencv-python-headless
+mediapipe
+ultralytics
+numpy
+Pillow
+scipy
+
+# ── Audio Processing ───────────────────────────────────
+soundfile
+
+# ── NOTE: deepface requires tensorflow which does NOT
+#    support Python 3.14 yet. The emotion detector
+#    degrades gracefully when deepface is unavailable.
+#    Install manually on Python 3.11 if needed:
+#    pip install deepface tf-keras
+
+# ── Testing ────────────────────────────────────────────
+pytest
+pytest-asyncio
+
+# ── Utilities ──────────────────────────────────────────
+slowapi
+python-dateutil
+pytz
